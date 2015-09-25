@@ -1,3 +1,4 @@
-Welcome to the itownsV1 wiki!
+**Wiki iTowns**
 
-[Structure des packages](Structure des packages)
+
+* [Structure des packages](Structure des packages)
