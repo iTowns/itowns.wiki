@@ -2,5 +2,5 @@
 
 
 * [Structure des packages](Structure des packages)
-* [Package SCENE](Package Scene)
-* [Package SCENE](Package Scene)
+* [Package Scene](Package Scene)
+* [Package Core](Package Core)
