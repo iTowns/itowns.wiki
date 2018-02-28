@@ -1,6 +1,6 @@
 **Wiki iTowns**
 
-iTowns (V2) [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
+iTowns [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
 
 **Documentation**
 
