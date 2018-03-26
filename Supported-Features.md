@@ -26,8 +26,11 @@ Guildelines to maintain this list of iTowns features:
 * [X] Potree BIN
 * [X] Potree CIN
 * [X] GPX (XML format for GPS tracks)
-* [X] OBJ
-* [X] Collada
+* [X] formats supported by Three.js  
+  * [X] OBJ
+  * [X] Collada
+  * [X] GLTF1
+  * [X] GLTF2
 * [ ] LAZ
 * [ ] PLY
 * [ ] SHP
