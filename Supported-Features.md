@@ -10,7 +10,7 @@ Guildelines to maintain this list of iTowns features:
 * [X] WMTS
   * [ ] GetCapabilities
 * [X] WMS
-  * [ ] GetCapabilities
+  * [ ] GetCapabilities ([#594](https://github.com/iTowns/itowns/pull/594))
 * [X] WFS
   * [ ] GetCapabilities
 * [X] TMS
