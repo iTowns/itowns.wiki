@@ -1,6 +1,7 @@
 Guildelines to maintain this list of iTowns features:
 - [X] Checked items list supported features.
 - [ ] The development of unchecked items is under discussion.
+  - [ ] use indentation to list sub-features.
 - Please add the relevant ticket number(s) next to each item.
 - Please add links to demos/examples illustrating each feature.
 
@@ -12,10 +13,11 @@ Guildelines to maintain this list of iTowns features:
   * [ ] GetCapabilities
 * [X] WFS
   * [ ] GetCapabilities
-* [X] WMTS
+* [X] TMS
   * [ ] GetCapabilities
 * [X] 3DTiles index
 * [X] Potree index
+* [ ] drag and dropped local file
 
 # Supported formats # 
 
@@ -25,10 +27,12 @@ Guildelines to maintain this list of iTowns features:
 * [X] Potree CIN
 * [X] GPX (XML format for GPS tracks)
 * [X] OBJ
+* [X] Collada
 * [ ] LAZ
 * [ ] PLY
+* [ ] SHP
 
 # Supported symbolizers # 
-* [X] Rasterization of 2D features
-* [X] Rasterization of 2D features
+* [X] Rasterization of 2D features into imagery layers
+* [X] Visualisation of 2D features as 3D geometries
 
