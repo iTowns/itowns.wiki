@@ -21,10 +21,12 @@ Guildelines to maintain this list of iTowns features:
 
 # Supported formats # 
 
-* [X] 3DTiles PNTS
-* [X] 3DTiles B3DM
-* [X] Potree BIN
-* [X] Potree CIN
+* [X] 3DTiles formats
+  * [X] PNTS
+  * [X] B3DM
+* [X] Potree formats
+  * [X] BIN
+  * [X] CIN
 * [X] GPX (XML format for GPS tracks)
 * [X] formats supported by Three.js  
   * [X] OBJ
