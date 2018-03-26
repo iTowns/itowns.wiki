@@ -10,26 +10,39 @@ Guildelines to maintain this list of iTowns features:
 ## Visualization
 
 - [X] Heterogeneous data visualization ( DEM, PointClouds, raster, vector…)
-- [X] Free camera movement : rotate, move
-- [X] Zoom in / Zoom out
+- [X] Camera navigation
+  - [X] Free camera movement : rotate, pan
+  - [X] Zoom in / Zoom out
+  - [X] Smooth transitions
+  - [X] Keyboard navigation
 - [X] Globe mode
 - [X] Planar mode
 - [X] [Stereographic view ( parallax, anaglyph, stereo)](http://www.itowns-project.org/itowns/examples/stereo.html)
 - [X] [Post-processing capabilities](http://www.itowns-project.org/itowns/examples/postprocessing.html)
 - [X] On-the-fly data loading
 - [X] LOD management
-- [ ] Point Cloud smart occlusion management ( hide points behind guessed surfaces)
+- [X] Point Cloud visualization
+  - [ ] Eye-dome lighting
+  - [ ] Point Cloud smart occlusion management ( hide points behind guessed surfaces)
+- [X] Terrain Clamping for Vector data
+- [X] Terrain exaggeration
+- [X] Horizon box
+- [X] Sun simulation
 
-## UI
+## UI & Widgets
 
 - [X] Dat menu widgets
 - [ ] Picking tool
 - [ ] Distance measurements tool
 - [ ] Surface measurements tool
 - [ ] Volume measurements tool
+- [ ] Annotations
 
-## Debug
 
+## Packaging and Debug
+
+- [X] Full build system
+- [X] NPM packages
 - [X] Debug tools : charts, events debugging, bounding boxes, wireframe mode
 - [X] Available in JSFiddle ( [e.g. a globe example](http://jsfiddle.net/iTownsIGN/zrdgzz26/?utm_source=website&utm_medium=embed&utm_campaign=zrdgzz26 )
 
