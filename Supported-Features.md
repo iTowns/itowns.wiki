@@ -44,13 +44,13 @@ Guildelines to maintain this list of iTowns features:
 - [X] Full build system
 - [X] NPM packages
 - [X] Debug tools : charts, events debugging, bounding boxes, wireframe mode
-- [X] Available in JSFiddle ( [e.g. a globe example](http://jsfiddle.net/iTownsIGN/zrdgzz26/?utm_source=website&utm_medium=embed&utm_campaign=zrdgzz26 )
+- [X] Available in JSFiddle ([e.g. a globe example](http://jsfiddle.net/iTownsIGN/zrdgzz26/?utm_source=website&utm_medium=embed&utm_campaign=zrdgzz26))
 
 # Supported protocols and formats
 
-## TileSets and protocals
+## TileSets and protocols
 
-* [X] 3DTiles formats & Tiles Hierarchy ( #185 )
+* [X] 3DTiles tilesets ( #185 )
 * [ ] 3DTiles Composite .cmpt
 * [X] Potree index
 * [ ] Drag and dropped local file
