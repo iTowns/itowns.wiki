@@ -5,7 +5,16 @@ Guildelines to maintain this list of iTowns features:
 - Please add the relevant ticket number(s) next to each item.
 - Please add links to demos/examples illustrating each feature.
 
-# Supported protocols
+# Supported protocols and formats
+
+## TileSets and protocals
+
+* [X] 3DTiles formats & Tiles Hierarchy ( #185 )
+* [ ] 3DTiles Composite .cmpt
+* [X] Potree index
+* [ ] Drag and dropped local file
+
+## 2D Rasters
 
 * [X] WMTS
   * [ ] GetCapabilities
@@ -15,26 +24,20 @@ Guildelines to maintain this list of iTowns features:
   * [ ] GetCapabilities
 * [X] TMS
   * [ ] GetCapabilities
-* [X] 3DTiles Tileset hierarchy
-* [X] Potree index
-* [ ] drag and dropped local file
+
+## 2D Vector data
+
+* [X] WFS
+  * [ ] GetCapabilities
 * [ ] Mapbox Vector Tiles : #182 and #658
-
-# Supported formats
-
-* [X] 3DTiles formats ( #185 )
-  * [X] Point Cloud .pnts
-  * [X] Batched 3D Model .b3dm
-  * [ ] Vector data .vctr
-  * [ ] Composite .cmpt
-  * [ ] Instanced 3D Model .i3dm
-* [X] Potree formats
-  * [X] BIN
-  * [X] CIN
 * [X] GPX (XML format for GPS tracks)
-* [ ] LAZ
-* [ ] PLY
 * [ ] SHP
+* [ ] 3DTiles Vector data .vctr
+
+## 3D Objects and meshes
+
+* [X] 3DTiles Batched 3D Model .b3dm
+* [ ] 3DTiles Instanced 3D Model .i3dm
 * [X] formats supported by Three.js ( [List of loaders](https://github.com/mrdoob/three.js/tree/dev/examples/js/loaders) ) 
   * [X] [OBJ](https://threejs.org/docs/examples/loaders/OBJLoader.html)
   * [X] [Collada](https://github.com/mrdoob/three.js/blob/dev/examples/js/loaders/ColladaLoader.js)
@@ -56,7 +59,25 @@ Guildelines to maintain this list of iTowns features:
   * [X] [KMZ](https://github.com/mrdoob/three.js/blob/dev/examples/js/loaders/KMZLoader.js)
 * [ ] Quantized Mesh terrain
 
-# Supported symbolizers
+## Point Clouds
+
+* [X] 3D Tiles Point Cloud .pnts
+* [X] Potree formats
+  * [X] BIN
+  * [X] CIN
+* [X] [LOPoCS PointCloud Streaming](https://github.com/Oslandia/lopocs)
+* [ ] LAZ
+* [ ] PLY
+
+## Immersive view
+
+* [ ] Panorama ( 360° ) images
+* [ ] Projective texturing / Oriented images
+
+## Others
+
+
+# Symbolizers
 
 * [X] Rasterization of 2D features into imagery layers
 * [X] Visualisation of 2D features as 3D geometries
