@@ -1,6 +1,6 @@
 **Wiki iTowns**
-
-iTowns [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap)
+* [Supported-Features](https://github.com/iTowns/itowns/wiki/Supported-Features)
+* [Roadmap](https://github.com/iTowns/itowns-project/wiki/Roadmap) (update needed)
 
 **Documentation**
 * [Globe controls](https://github.com/iTowns/itowns/wiki/Controls-globe/)
