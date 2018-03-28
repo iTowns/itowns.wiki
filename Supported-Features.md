@@ -50,10 +50,10 @@ Guildelines to maintain this list of iTowns features:
 
 ## TileSets and protocols
 
-* [X] 3DTiles tilesets ( #185 )
+* [X] 3DTiles tilesets ([#185](https://github.com/iTowns/itowns/pull/185))
 * [ ] 3DTiles Composite .cmpt
 * [X] Potree index
-* [ ] Drag and dropped local file
+* [ ] Drag and dropped local file ([#705](https://github.com/iTowns/itowns/pull/705))
 
 ## 2D Rasters
 
