@@ -70,10 +70,11 @@ Guildelines to maintain this list of iTowns features:
 
 * [X] WFS
   * [ ] GetCapabilities
-* [ ] Mapbox Vector Tiles : #182 and #658
+* [X] Mapbox Vector Tiles
+* [ ] Label/Text/Symbol (Q1 2020)
 * [X] GPX (XML format for GPS tracks)
 * [X] GeoJSON
-* [ ] SHP
+* [X] SHP
 * [ ] 3DTiles Vector data .vctr
 
 ## 3D Objects and meshes
