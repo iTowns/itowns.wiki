@@ -71,7 +71,7 @@ Guildelines to maintain this list of iTowns features:
 * [X] WFS
   * [ ] GetCapabilities
 * [X] Mapbox Vector Tiles
-* [ ] Label/Text/Symbol (Q1 2020)
+* [ ] Label/Text/Symbol (**Q1 2020**)
 * [X] GPX (XML format for GPS tracks)
 * [X] GeoJSON
 * [X] SHP
@@ -115,7 +115,7 @@ Guildelines to maintain this list of iTowns features:
 ## Immersive view
 
 * [ ] Panorama ( 360° ) images
-* [ ] Projective texturing / Oriented images
+* [X] Projective texturing / Oriented images
 
 ## Others
 
