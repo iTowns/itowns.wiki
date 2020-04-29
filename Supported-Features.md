@@ -32,7 +32,7 @@ Guildelines to maintain this list of iTowns features:
 ## UI & Widgets
 
 - [X] Dat menu widgets
-- [ ] Picking tool
+- [X] Picking tool
 - [ ] Distance measurements tool
 - [ ] Surface measurements tool
 - [ ] Volume measurements tool
@@ -53,7 +53,7 @@ Guildelines to maintain this list of iTowns features:
 * [X] 3DTiles tilesets ([#185](https://github.com/iTowns/itowns/pull/185))
 * [ ] 3DTiles Composite .cmpt
 * [X] Potree index
-* [ ] Drag and dropped local file ([#705](https://github.com/iTowns/itowns/pull/705))
+* [X] Drag and dropped local file ([#705](https://github.com/iTowns/itowns/pull/705))
 
 ## 2D Rasters
 
