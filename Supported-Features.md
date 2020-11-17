@@ -71,10 +71,12 @@ Guildelines to maintain this list of iTowns features:
 * [X] WFS
   * [ ] GetCapabilities
 * [X] Mapbox Vector Tiles
-* [ ] Label/Text/Symbol (**Q1 2020**)
+* [X] Label/Text/Symbol
 * [X] GPX (XML format for GPS tracks)
 * [X] GeoJSON
 * [X] SHP
+* [X] CSV/VRT
+* [X] Pyramidal TIFF
 * [ ] 3DTiles Vector data .vctr
 
 ## 3D Objects and meshes
@@ -109,6 +111,7 @@ Guildelines to maintain this list of iTowns features:
   * [X] BIN
   * [X] CIN
 * [X] [LOPoCS PointCloud Streaming](https://github.com/Oslandia/lopocs)
+* [X] Entwine Point Tile (ept) formats
 * [ ] LAZ
 * [ ] PLY
 
