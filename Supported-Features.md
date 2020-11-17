@@ -82,7 +82,7 @@ Guildelines to maintain this list of iTowns features:
 ## 3D Objects and meshes
 
 * [X] 3DTiles Batched 3D Model .b3dm
-* [ ] 3DTiles Instanced 3D Model .i3dm
+* [X] 3DTiles Instanced 3D Model .i3dm
 * [X] formats supported by Three.js ( [List of loaders](https://github.com/mrdoob/three.js/tree/dev/examples/js/loaders) ) 
   * [X] [OBJ](https://threejs.org/docs/examples/loaders/OBJLoader.html)
   * [X] [Collada](https://github.com/mrdoob/three.js/blob/dev/examples/js/loaders/ColladaLoader.js)
