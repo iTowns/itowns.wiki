@@ -10,7 +10,7 @@
 
 ## Releases
 
-* [Releases]()
+* [Releases](https://github.com/iTowns/itowns/wiki/Releases-and-dependencies-updates)
 
 ## Features and roadmap (outdated)
 
