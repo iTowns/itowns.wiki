@@ -33,7 +33,9 @@ It :
 
 ### Publish a release
 
-The publication of a release is a three independent steps process, that is automated in the [integration/deployment script](https://github.com/iTowns/itowns/blob/master/.github/workflows/integration.yml). This process is launched each time a commit with a name like `release vX.X.X` (like the one automatically generated when [running the `bump` script](#submit-a-release)) is merged into `master` branch. The three steps are :
+The publication of a release is a three independent steps process, that is automated in the [integration/deployment script](https://github.com/iTowns/itowns/blob/master/.github/workflows/integration.yml). This process is launched each time a commit with a name like `release vX.X.X` (like the one automatically generated when [running the `bump` script](#submit-a-release)) is merged into `master` branch.
+
+The three steps are :
 * The publication of iTowns package in [npm public registry](https://docs.npmjs.com/about-the-public-npm-registry) ;
 * The deployment of iTowns package in [itowns examples and documentation website](https://github.com/iTowns/itowns.github.io) ;
 * The creation of a GitHub release published on [iTowns' GitHub releases page](https://github.com/iTowns/itowns/releases) with the appropriate [tag](https://github.com/iTowns/itowns/tags).
