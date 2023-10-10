@@ -17,6 +17,7 @@ A document about the release and dependencies update timelines and about how to 
 To submit a release, one needs to : 
 * checkout from iTowns' master branch on a new local branch ;
 * run `npm run bump` locally ;
+* run `npm install` ; (to increase itowns version number in `package-lock.json`)
 * submit the automatically generated commit - without changing its name - in a pull request.
 
 The `bump` script is the following : 
