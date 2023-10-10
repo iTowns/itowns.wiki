@@ -15,7 +15,7 @@ A document about the release and dependencies update timelines and about how to 
 ### Submit a release
 
 To submit a release, one needs to : 
-* checkout from iTowns' master branch on a local repository ;
+* checkout from iTowns' master branch on a new local branch ;
 * run `npm run bump` locally ;
 * submit the automatically generated commit - without changing its name - in a pull request.
 
