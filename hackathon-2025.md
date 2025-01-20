@@ -10,7 +10,7 @@ IGN France - GeoRoom
 # Project Plans
 _i.e what do you wish/want/plan to work on during these days ?_
 
-* Build a web 3d view with IGN and my own data
+* Build a web 3d view with my own data and that of IGN
 
 # Participants
 
