@@ -17,6 +17,7 @@ _i.e what do you wish/want/plan to work on during these days ?_
 | Name    | Email | Organisation | Thu | Fri | Likelihood |
 | -------- | ------- |------- | ------- | ------- | ------- | 
 | Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain |
+| Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable |
 
 # Individual preparation
 
