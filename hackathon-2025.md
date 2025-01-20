@@ -23,6 +23,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain | x |
 | Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable | x |
 | Maria Ibarra | maria.ibarra@ign.fr | IGN | x | x | certain | x |
+| Raphaël Duhen | raphael.duhen@ign.fr | IGN | x | x | certain | x |
 
 # Individual preparation
 
