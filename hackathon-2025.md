@@ -14,14 +14,20 @@ _i.e what do you wish/want/plan to work on during these days ?_
 
 # Participants
 
-| Name    | Email | Organisation | Thu | Fri | Likelihood |
-| -------- | ------- |------- | ------- | ------- | ------- | 
-| Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain |
-| Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable |
+Please inform your participation in the following table.
+
+We propose to participants a social evening on thursday evening ; share a beer (or other) together. In order to find a place where we can all be, please also inform your participation.
+
+| Name    | Email | Organisation | Thu | Fri | Likelihood | Event |
+| -------- | ------- |------- | ------- | ------- | ------- | ------- | 
+| Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain | x |
+| Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable | x |
 
 # Individual preparation
 
 * Bring your own laptop
 * Install Git and come with a working development environment
 * It will be great if you have allready your own fork of iTowns !
+
+
 
