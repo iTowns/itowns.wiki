@@ -16,7 +16,7 @@ _i.e what do you wish/want/plan to work on during these days ?_
 
 Please indicate your participation in the following table.
 
-We're proposing a social event Thursday evening; sharing a beer (or other) together. In order to find a place where we can all meet, please also let us know if you will be attending the evening. 
+We're proposing a social event Thursday evening; sharing a beer (or other) together. In order to find a place where we can all meet. Please also let us know if you will be attending the evening. 
 
 | Name    | Email | Organisation | Thu | Fri | Likelihood | Evening |
 | -------- | ------- |------- | ------- | ------- | ------- | ------- | 
