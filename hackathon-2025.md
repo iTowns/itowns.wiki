@@ -14,14 +14,15 @@ _i.e what do you wish/want/plan to work on during these days ?_
 
 # Participants
 
-Please inform your participation in the following table.
+Please indicate your participation in the following table.
 
-We propose to participants a social evening on thursday evening ; share a beer (or other) together. In order to find a place where we can all be, please also inform your participation.
+We're proposing a social event Thursday evening; sharing a beer (or other) together. In order to find a place where we can all meet, please also let us know if you will be attending the evening. 
 
-| Name    | Email | Organisation | Thu | Fri | Likelihood | Event |
+| Name    | Email | Organisation | Thu | Fri | Likelihood | Evening |
 | -------- | ------- |------- | ------- | ------- | ------- | ------- | 
 | Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain | x |
 | Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable | x |
+| Maria Ibarra | maria.ibarra@ign.fr | IGN | x | x | certain | x |
 
 # Individual preparation
 
