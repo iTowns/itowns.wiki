@@ -1,7 +1,7 @@
 We purpose an ...
 
 # Dates and Times
-13 & 14 march
+Thursday 13 & Fryday 14 march 2025
 
 # Location
 IGN France - GeoRoom
