@@ -1,1 +1,1 @@
-je peux faire des trucs
+je peux retirer des pieds de page
