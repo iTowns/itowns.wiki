@@ -18,4 +18,9 @@ _i.e what do you wish/want/plan to work on during these days ?_
 | -------- | ------- |------- | ------- | ------- | ------- | 
 | Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain |
 
+# Individual preparation
+
+* Bring your own laptop
+* Install Git and come with a working development environment
+* It will be great if you have allready your own fork of iTowns !
 
