@@ -22,4 +22,4 @@ Outdated:
 * [Globe controls, key and mouse](https://github.com/iTowns/itowns/wiki/Controls-globe/)
 * [High level Api documentation](http://www.itowns-project.org/itowns/docs/#home)
 
-test Maria
+
