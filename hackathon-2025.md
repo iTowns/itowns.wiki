@@ -24,6 +24,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Nicolas Bellaiche | nicolas.bellaiche@ign.fr | IGN | x | x | probable | x |
 | Maria Ibarra | maria.ibarra@ign.fr | IGN | x | x | certain | x |
 | Raphaël Duhen | raphael.duhen@ign.fr | IGN | x | x | certain | x |
+| Vincent Jaillot | vjaillot@cirilgroup.com | Ciril Group | x | x | certain | x |
 
 # Individual preparation
 
