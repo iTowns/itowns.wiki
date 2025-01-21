@@ -2,6 +2,7 @@ IGN and Ciril Group are delighted to invite you to an iTowns Hackathon on March 
 
 # Dates and Times
 Thursday 13 & Fryday 14 march 2025
+We hope to start at 9am
 
 # Location
 IGN France - GeoRoom
