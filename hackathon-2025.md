@@ -1,7 +1,7 @@
 IGN and Ciril Group are delighted to invite you to an iTowns Hackathon on March 13 and 14 at IGN in St Mandé. These two days will be an opportunity to discuss, program, test and learn... And above all, to have a great time together! We'll be giving you more details shortly. Reserve your place on this wiki !
 
 # Dates and Times
-Thursday 13 & Fryday 14 march 2025
+Thursday 13 & Friday 14 march 2025
 
 We hope to start at 9am
 
