@@ -29,6 +29,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Vincent Jaillot | vjaillot@cirilgroup.com | Ciril Group | x | x | certain | x |
 | Irénée Dubourg | idubourg@cirilgroup.com | Ciril Group | x | x | certain | x |
 | Anthony Gullient | agullient@cirilgroup.com | Ciril Group | x | x | certain | x |
+| Quentin Bouillaguet | quentin.bouillaguet(at)ign.fr | IGN | x | x | certain | x |
 
 # Individual preparation
 
