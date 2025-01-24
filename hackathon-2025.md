@@ -30,7 +30,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Irénée Dubourg | idubourg@cirilgroup.com | Ciril Group | x | x | certain | x |
 | Anthony Gullient | agullient@cirilgroup.com | Ciril Group | x | x | certain | x |
 | Quentin Bouillaguet | quentin.bouillaguet(at)ign.fr | IGN | x | x | certain | x |
-| Gérald Choqueux |  | ENSG | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Gérald Choqueux |  | ENSG/Lastig | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Line Gallen | line.gallen@ign.fr | IGN | x | x | certain | x |
 
 # Individual preparation
