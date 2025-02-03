@@ -32,6 +32,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Quentin Bouillaguet | quentin.bouillaguet(at)ign.fr | IGN | x | x | certain | x |
 | Gérald Choqueux |  | ENSG/Lastig | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Line Gallen | line.gallen@ign.fr | IGN | x | x | certain | x |
+| Madec Germerie Guizouarn | madec.germerie-guizouarn@ign.fr | IGN | x | x | certain | x |
 
 # Individual preparation
 
