@@ -5,8 +5,8 @@ IGN and Ciril Group are delighted to invite you to an **iTowns Hackathon** on **
 These two days will be an opportunity to discuss, program, test and learn - and above all, have a great time together! **Book your place on this wiki!**
 
 ## 📅 Dates and Times
-- Thursday 13 & Friday 14 march 2025
-- We'll start around 9am
+- **Thursday 13 & Friday 14 march 2025**
+- Start time: **9:00-9:30 AM**
 
 ## 📍 Location
 [Géoroom, 8 Av. Pasteur, 94160 SAINT-MANDÉ, France](https://www.openstreetmap.org/way/541473683)
@@ -45,9 +45,9 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 
 ## 🔧 Individual preparation
 
-* Bring your own laptop
-* Install Git and come with a working development environment
-* It will be great if you have allready your own fork of iTowns !
+* **Bring your own laptop**
+* **Install Git** and come with a working development environment
+* It would be great if you have already your own fork of iTowns !
 
 
 
