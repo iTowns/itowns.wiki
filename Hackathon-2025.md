@@ -47,7 +47,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 
 * **Bring your own laptop**
 * **Install Git** and come with a working development environment
-* It would be great if you have already your own fork of iTowns !
+* **It would be great if you have already your own fork of iTowns!**
 
 
 
