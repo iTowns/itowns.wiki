@@ -1,18 +1,23 @@
 IGN and Ciril Group are delighted to invite you to an iTowns Hackathon on March 13 and 14 at the french National Institute of Geographic (IGN) in Saint Mandé, France. These two days will be an opportunity to discuss, program, test and learn... And above all, have a great time together! Book your place on this wiki!
 
-# Dates and Times
+# 📅 Dates and Times
 - Thursday 13 & Friday 14 march 2025
 - We'll start around 9am
 
-# Location
+# 📍 Location
 [Géoroom, 8 Av. Pasteur, 94160 SAINT-MANDÉ, France](https://www.openstreetmap.org/way/541473683)
 
-# Project Plans
-_i.e what do you wish/want/plan to work on during these days ?_
+# 🚀 Project Plans
+We have some ideas for this hackaton, but feel free to propose a subject of your interest!
+Here are the current subjects :
+- Improving support for the Mapbox Vector Tile and Style specification (performance and visual alike)
+- Support for the Mapbox RGB terrain format
+- Experimenting with 2D vector accelerated rendering
+- Enhancing TMS support in planar view: [GitHub issue #2290](https://github.com/iTowns/itowns/issues/2290)
+- Migration to TypeScript (there is a lot of work here ;))
+- Experimenting with "proof of concepts" with your data and use cases
 
-* Build a web 3d view with my own data and that of IGN
-
-# Participants
+# 👥 Participants
 
 Please indicate your participation in the following table.
 
