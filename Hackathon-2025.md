@@ -12,7 +12,7 @@ These two days will be an opportunity to discuss, program, test and learn - and 
 [Géoroom, 8 Av. Pasteur, 94160 SAINT-MANDÉ, France](https://www.openstreetmap.org/way/541473683)
 
 ## 🚀 Project Plans
-We have some ideas for this hackaton, but feel free to propose a topic of your own!
+We have some ideas for this hackaton, but **feel free to propose a topic of your own**!
 
 Here are the current subjects :
 - Improving support for the Mapbox Vector Tile and Style specification (performance and visual alike)
