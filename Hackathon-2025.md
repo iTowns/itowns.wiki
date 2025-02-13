@@ -49,5 +49,9 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 * **Install Git** and come with a working development environment
 * **It would be great if you have already your own fork of iTowns!**
 
+## 📧 Contact
+- quentin.bouillaguet(at)ign.fr
+- antoine.lavenant(at)ign.fr
+- maria.ibarra(at)ign.fr
 
 
