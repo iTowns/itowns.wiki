@@ -2,12 +2,10 @@ IGN and Ciril Group are delighted to invite you to an iTowns Hackathon on March 
 
 # Dates and Times
 - Thursday 13 & Friday 14 march 2025
-- [Géoroom, 8 Av. Pasteur, 94160 SAINT-MANDÉ, France](https://www.openstreetmap.org/way/541473683)
 - We'll start around 9am
 
 # Location
-IGN France - GeoRoom
-73 avenue Paris St Mandé
+[Géoroom, 8 Av. Pasteur, 94160 SAINT-MANDÉ, France](https://www.openstreetmap.org/way/541473683)
 
 # Project Plans
 _i.e what do you wish/want/plan to work on during these days ?_
