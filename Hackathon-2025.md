@@ -15,10 +15,14 @@ These two days will be an opportunity to discuss, program, test and learn - and 
 We have some ideas for this hackaton, but **feel free to propose a topic of your own**!
 
 Here are the current subjects :
+- Enhancing TMS support in planar view: [GitHub issue #2290](https://github.com/iTowns/itowns/issues/2290)
+- Clarify the current and target architecture
+- How to improve performance: what are the key points to improve?
+- Improve tile subdivision mechanism and fetching strategies
+- Add perf regression tests
 - Improving support for the Mapbox Vector Tile and Style specification (performance and visual alike)
 - Support for the Mapbox RGB terrain format
 - Experimenting with 2D vector accelerated rendering
-- Enhancing TMS support in planar view: [GitHub issue #2290](https://github.com/iTowns/itowns/issues/2290)
 - Migration to TypeScript (there is a lot of work here ;))
 - Experimenting with "proof of concepts" with your data and use cases
 
