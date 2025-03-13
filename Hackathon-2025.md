@@ -46,6 +46,7 @@ We're proposing a social event Thursday evening; sharing a beer (or other) toget
 | Line Gallen | line.gallen@ign.fr | IGN | x | x | certain | x |
 | Madec Germerie Guizouarn | madec.germerie-guizouarn@ign.fr | IGN | x | x | certain | x |
 | Clément Colin | clement.colin@berger-levrault.com | Carl Berger-Levrault | x | x | certain | x |
+| Julius Bañgate | julius.bangate@ign.fr | IGN/ENSG/Lastig | x | x | certain |  |
 
 ## 🔧 Individual preparation
 
