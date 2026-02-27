@@ -15,6 +15,9 @@ Here are the current subjects :
 - Improving 3D labels rendering
 - Migration to TypeScript
 - Experimenting with "proof of concepts" with your data and use cases
+- Check and update the doc
+- Check and update the governance
+- OSGeo proposal
 
 ## 👥 Participants
 
