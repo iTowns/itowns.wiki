@@ -28,7 +28,7 @@ We're proposing a social event Monday evening; sharing a beer (or other) togethe
 | Name    | Email | Organisation | Mon | Tue | Likelihood | Evening |
 | -------- | ------- |------- | ------- | ------- | ------- | ------- | 
 | Antoine Lavenant | antoine.lavenant@ign.fr | IGN | x | x | certain |  |
-| Maria Ibarra | maria.ibarra@ign.fr | IGN | x | x | certain |  |
+| Maria Ibarra | maria.ibarra@ign.fr | IGN |   | x | certain |  |
 | Raphaël Duhen | raphael.duhen@ign.fr | IGN | x | x | certain |  |
 | Quentin Bouillaguet | quentin.bouillaguet(at)ign.fr | IGN | x | x | certain |  |
 | Madec Germerie Guizouarn | madec.germerie-guizouarn@ign.fr | IGN | x | x | certain |  |
