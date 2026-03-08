@@ -31,7 +31,7 @@ We're proposing a social event Monday evening; sharing a beer (or other) togethe
 | Maria Ibarra | maria.ibarra@ign.fr | IGN |   | x | certain |  |
 | Raphaël Duhen | raphael.duhen@ign.fr | IGN | x | x | certain |  |
 | Quentin Bouillaguet | quentin.bouillaguet(at)ign.fr | IGN | x | x | certain |  |
-| Madec Germerie Guizouarn | madec.germerie-guizouarn@ign.fr | IGN | x | x | certain |  |
+| Madec Germerie Guizouarn | madec.germerie-guizouarn@ign.fr | IGN | x | x | certain | x |
 | François Toromanoff | francois.toromanoff@ign.fr | IGN | x | x | certain |  |
 | Anthony Gullient | agullient@cirilgroup.com | Ciril Group | x | x | certain |  |
 | Irénée Dubourg | idubourg@cirilgroup.com | Ciril Group | x | x | certain | x |
