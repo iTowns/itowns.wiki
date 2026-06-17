@@ -129,8 +129,10 @@ Guildelines to maintain this list of iTowns features:
   * [X] Potree 1
   * [X] Potree 2
 * [X] [LOPoCS PointCloud Streaming](https://github.com/Oslandia/lopocs)
-* [X] [Entwine Point Tile (.ept) formats](https://entwine.io/)
-* [X] LAZ, LAS
+* [X] [Entwine Point Tile (.ept) format](https://entwine.io/)
+* [X] LAZ, LAS formats
+* [X] Cloud Optimized Point Cloud [COPC](https://copc.io/)
+* [X] Virtual Point Cloud [VPC](https://github.com/PDAL/wrench/blob/main/vpc-spec.md)
 * [ ] PLY
 
 ## Immersive view
