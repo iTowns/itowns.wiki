@@ -1,10 +1,10 @@
-# Roadmap
+# 🗺️Roadmap
 
 > **Note:** 
 The Roadmap is not a contractual document and is subject to frequent changes. Priorities evolve and it is always difficult to anticipate the complexity of a change before implementing it.
 
 ---
-# Planned 
+# 📅 Planned 
 
 ## 2026 - S2
 
@@ -35,7 +35,7 @@ The Roadmap is not a contractual document and is subject to frequent changes. Pr
 - Optimization of examples and documentation for AI code generation assistants
 - Performance analysis and improvement 
 
-# Backlog
+# ⏳Backlog
 (subject to changes)
 - On the fly raster reprojection
 - Standalone iTowns deployment 
@@ -43,7 +43,7 @@ The Roadmap is not a contractual document and is subject to frequent changes. Pr
 
 > Feel free to [propose an idea](https://github.com/iTowns/itowns/discussions/categories/ideas) or [a new feature](https://github.com/iTowns/itowns/discussions/categories/next-features)
 
-# Shipped
+# ✅ Shipped
 ## 2026 - S1
 
 - Examples and demos inprovement 
