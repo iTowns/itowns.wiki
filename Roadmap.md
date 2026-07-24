@@ -18,6 +18,7 @@ The Roadmap is not a contractual document and is subject to frequent changes. Pr
 - Migration to TypeScript (improved maintainability and easier onboarding)
 - Oriented images support through [Panoramax](https://panoramax.fr/)
 - Extrusion of lines 
+- Overhaul of controls
 
 
 ### Community & Governance
