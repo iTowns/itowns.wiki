@@ -12,4 +12,7 @@
 
 * [Releases](https://github.com/iTowns/itowns/wiki/Releases-and-dependencies-updates)
 
+## Roadmap
+* [Roadmap](https://github.com/iTowns/itowns/wiki/Roadmap)
+
 
